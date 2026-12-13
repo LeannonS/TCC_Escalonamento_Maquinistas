@@ -144,9 +144,9 @@ int main()
     // Vetor com os tamanhos de vac disponíveis
     vector<int> tamanhosVac = {15, 30, 45, 60, 90, 180, 360};
 
-    int inicioS = 3;
-    int inicioV = 8;
-    int inicioTamVac = 6;
+    int inicioS = 0;
+    int inicioV = 16;
+    int inicioTamVac = 0;
 
     // for responsavel pelo número do arquivo start (0 a 9)
     for (int s = inicioS; s <= 9; s++)
@@ -225,7 +225,7 @@ int main()
                                         numMaquinistasDevendoFerias, maquinistasUtilizados, tarefasSemMaquinista, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f, 1.0f);
 
                 // cout << "Função Objetivo: " << fixed << setprecision(4) << fo << endl << endl;
-                // utils.salvarResultado("resultado.txt", escala, numMaquinistas, k);
+                utils.salvarResultado("resultado.txt", escala, numMaquinistas, k);
 
                 // int vv=0;
 
@@ -235,6 +235,13 @@ int main()
                 {
                     for(int i = 0; i < numIteracoes; i++)
                     {
+                        for(int i = 0; i < numMaquinistas; i++)
+                        {
+                            if(escala[i][0] == 12)
+                            {
+                                escala[i][0] = 10;
+                            }
+                        }
                         // zera a escala de todos maquinistas para o dia 0
                         for(int m = 0; m < numMaquinistas; m++)
                         {
@@ -276,7 +283,7 @@ int main()
                             {     
                                 fo = fo_atual;
                                 // cout << "Função Objetivo: " << fixed << setprecision(4) << fo << endl << endl;
-                                // utils.salvarResultado("resultado.txt", escala, numMaquinistas, k);
+                                utils.salvarResultado("resultado.txt", escala, numMaquinistas, k);
                             }
                         }
                         if(fo <= 0.9) break;
@@ -302,6 +309,7 @@ int main()
                 // Salva no arquivo e imprime no console de forma idêntica e alinhada
                 arquivoLog << linhaFormatada.str() << endl;
                 cout << linhaFormatada.str() << endl;
+                return 0;
 
                 // cout << fo << endl;
 
