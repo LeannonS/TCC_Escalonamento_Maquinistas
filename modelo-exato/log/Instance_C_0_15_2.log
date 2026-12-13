@@ -1,0 +1,150 @@
+
+Gurobi 12.0.1 (linux64) logging started Sun Nov 16 15:36:34 2025
+
+Set parameter Username
+Set parameter LicenseID to value 2661441
+Academic license - for non-commercial use only - expires 2026-05-06
+Set parameter LogToConsole to value 0
+Set parameter TimeLimit to value 3600
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (linux64 - "Ubuntu 24.04.2 LTS")
+
+CPU model: 12th Gen Intel(R) Core(TM) i7-12700H, instruction set [SSE2|AVX|AVX2]
+Thread count: 20 physical cores, 20 logical processors, using up to 20 threads
+
+Non-default parameters:
+TimeLimit  3600
+LogToConsole  0
+
+Optimize a model with 11492 rows, 51020 columns and 383120 nonzeros
+Model fingerprint: 0x678ee45b
+Variable types: 0 continuous, 51020 integer (51020 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 5e+00]
+  Objective range  [1e+00, 1e+01]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Presolve removed 7634 rows and 39880 columns
+Presolve time: 0.47s
+Presolved: 3858 rows, 11140 columns, 68522 nonzeros
+Variable types: 0 continuous, 11140 integer (11140 binary)
+
+Root relaxation: objective -7.456522e+01, 12595 iterations, 1.18 seconds (1.56 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  -74.56522    0  355          -  -74.56522      -     -    2s
+H    0     0                     -71.0000000  -74.56522  5.02%     -    2s
+H    0     0                     -72.0000000  -74.56522  3.56%     -    2s
+H    0     0                     -73.0000000  -74.56522  2.14%     -    2s
+     0     0  -74.00000    0  501  -73.00000  -74.00000  1.37%     -    3s
+     0     0 infeasible    0       -73.00000  -73.00000  0.00%     -    3s
+
+Explored 1 nodes (25127 simplex iterations) in 3.48 seconds (4.96 work units)
+Thread count was 20 (of 20 available processors)
+
+Solution count 3: -73 -72 -71 
+No other solutions better than -73
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective -7.300000000000e+01, best bound -7.300000000000e+01, gap 0.0000%
+
+Gurobi 12.0.1 (linux64) logging started Sun Nov 16 15:49:32 2025
+
+Set parameter Username
+Set parameter LicenseID to value 2661441
+Academic license - for non-commercial use only - expires 2026-05-06
+Set parameter LogToConsole to value 0
+Set parameter TimeLimit to value 3600
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (linux64 - "Ubuntu 24.04.2 LTS")
+
+CPU model: 12th Gen Intel(R) Core(TM) i7-12700H, instruction set [SSE2|AVX|AVX2]
+Thread count: 20 physical cores, 20 logical processors, using up to 20 threads
+
+Non-default parameters:
+TimeLimit  3600
+LogToConsole  0
+
+Optimize a model with 11492 rows, 51020 columns and 383120 nonzeros
+Model fingerprint: 0x678ee45b
+Variable types: 0 continuous, 51020 integer (51020 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 5e+00]
+  Objective range  [1e+00, 1e+01]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Presolve removed 7634 rows and 39880 columns
+Presolve time: 0.44s
+Presolved: 3858 rows, 11140 columns, 68522 nonzeros
+Variable types: 0 continuous, 11140 integer (11140 binary)
+
+Root relaxation: objective -7.456522e+01, 12595 iterations, 1.11 seconds (1.56 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  -74.56522    0  355          -  -74.56522      -     -    2s
+H    0     0                     -71.0000000  -74.56522  5.02%     -    2s
+H    0     0                     -72.0000000  -74.56522  3.56%     -    2s
+H    0     0                     -73.0000000  -74.56522  2.14%     -    2s
+     0     0  -74.00000    0  501  -73.00000  -74.00000  1.37%     -    3s
+     0     0 infeasible    0       -73.00000  -73.00000  0.00%     -    3s
+
+Explored 1 nodes (25127 simplex iterations) in 3.28 seconds (4.96 work units)
+Thread count was 20 (of 20 available processors)
+
+Solution count 3: -73 -72 -71 
+No other solutions better than -73
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective -7.300000000000e+01, best bound -7.300000000000e+01, gap 0.0000%
+
+Gurobi 12.0.1 (linux64) logging started Sun Nov 16 15:51:26 2025
+
+Set parameter Username
+Set parameter LicenseID to value 2661441
+Academic license - for non-commercial use only - expires 2026-05-06
+Set parameter LogToConsole to value 0
+Set parameter TimeLimit to value 3600
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (linux64 - "Ubuntu 24.04.2 LTS")
+
+CPU model: 12th Gen Intel(R) Core(TM) i7-12700H, instruction set [SSE2|AVX|AVX2]
+Thread count: 20 physical cores, 20 logical processors, using up to 20 threads
+
+Non-default parameters:
+TimeLimit  3600
+LogToConsole  0
+
+Optimize a model with 11512 rows, 51020 columns and 383420 nonzeros
+Model fingerprint: 0x06e48134
+Variable types: 0 continuous, 51020 integer (51020 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 5e+00]
+  Objective range  [1e+00, 1e+01]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+01]
+Presolve removed 7791 rows and 40343 columns
+Presolve time: 0.50s
+Presolved: 3721 rows, 10677 columns, 65782 nonzeros
+Variable types: 0 continuous, 10677 integer (10677 binary)
+
+Root relaxation: objective -6.456522e+01, 14134 iterations, 1.20 seconds (1.61 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  -64.56522    0  366          -  -64.56522      -     -    2s
+H    0     0                     -61.0000000  -64.56522  5.84%     -    2s
+H    0     0                     -62.0000000  -64.56522  4.14%     -    2s
+H    0     0                     -63.0000000  -64.56522  2.48%     -    2s
+     0     0  -64.00276    0  502  -63.00000  -64.00276  1.59%     -    3s
+     0     0 infeasible    0       -63.00000  -63.00000  0.00%     -    3s
+
+Explored 1 nodes (27731 simplex iterations) in 3.54 seconds (5.12 work units)
+Thread count was 20 (of 20 available processors)
+
+Solution count 3: -63 -62 -61 
+No other solutions better than -63
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective -6.300000000000e+01, best bound -6.300000000000e+01, gap 0.0000%

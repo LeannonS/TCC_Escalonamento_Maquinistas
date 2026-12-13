@@ -1,0 +1,61 @@
+
+Gurobi 12.0.1 (linux64) logging started Sun Nov 16 14:33:53 2025
+
+Set parameter Username
+Set parameter LicenseID to value 2661441
+Academic license - for non-commercial use only - expires 2026-05-06
+Set parameter LogToConsole to value 0
+Set parameter TimeLimit to value 3600
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (linux64 - "Ubuntu 24.04.2 LTS")
+
+CPU model: 12th Gen Intel(R) Core(TM) i7-12700H, instruction set [SSE2|AVX|AVX2]
+Thread count: 20 physical cores, 20 logical processors, using up to 20 threads
+
+Non-default parameters:
+TimeLimit  3600
+LogToConsole  0
+
+Optimize a model with 11492 rows, 51020 columns and 383120 nonzeros
+Model fingerprint: 0x7b7e0d8a
+Variable types: 0 continuous, 51020 integer (51020 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 5e+00]
+  Objective range  [1e+00, 1e+01]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Presolve removed 7640 rows and 39892 columns
+Presolve time: 0.48s
+Presolved: 3852 rows, 11128 columns, 68430 nonzeros
+Variable types: 0 continuous, 11128 integer (11128 binary)
+
+Root relaxation: objective -1.452288e+02, 14647 iterations, 1.29 seconds (1.86 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 -145.22879    0  560          - -145.22879      -     -    2s
+H    0     0                     339.0000000 -145.22879   143%     -    2s
+     0     0 -144.46316    0  692  339.00000 -144.46316   143%     -    3s
+H    0     0                     279.0000000 -144.46316   152%     -    3s
+     0     0 -144.45745    0  702  279.00000 -144.45745   152%     -    3s
+     0     0 -144.45745    0  710  279.00000 -144.45745   152%     -    3s
+     0     0 -144.44749    0  663  279.00000 -144.44749   152%     -    4s
+H    0     0                     259.0000000 -144.44749   156%     -    4s
+H    0     0                    -144.0000000 -144.44749  0.31%     -    4s
+     0     0 -144.44749    0  663 -144.00000 -144.44749  0.31%     -    4s
+
+Cutting planes:
+  Gomory: 7
+  Clique: 63
+  MIR: 2
+  GUB cover: 2
+  Zero half: 27
+
+Explored 1 nodes (25751 simplex iterations) in 4.57 seconds (6.50 work units)
+Thread count was 20 (of 20 available processors)
+
+Solution count 4: -144 259 279 339 
+No other solutions better than -144
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective -1.440000000000e+02, best bound -1.440000000000e+02, gap 0.0000%

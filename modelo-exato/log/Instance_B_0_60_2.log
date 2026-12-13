@@ -1,0 +1,99 @@
+
+Gurobi 13.0.2 (linux64) logging started Fri Oct 30 23:29:54 2026
+
+Set parameter Username
+Set parameter LicenseID to value 2836976
+Academic license - for non-commercial use only - expires 2027-06-19
+Set parameter LogToConsole to value 0
+Set parameter TimeLimit to value 3600
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (linux64 - "Ubuntu 24.04.4 LTS")
+
+CPU model: 13th Gen Intel(R) Core(TM) i5-13420H, instruction set [SSE2|AVX|AVX2]
+Thread count: 12 physical cores, 12 logical processors, using up to 12 threads
+
+Non-default parameters:
+TimeLimit  3600
+LogToConsole  0
+
+Optimize a model with 47872 rows, 204020 columns and 1915220 nonzeros (Min)
+Model fingerprint: 0x71f41cc5
+Model has 1220 linear objective coefficients
+Variable types: 0 continuous, 204020 integer (204020 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 5e+00]
+  Objective range  [1e+01, 1e+04]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 3e+01]
+
+Presolve removed 27560 rows and 150676 columns
+Presolve time: 3.40s
+Presolved: 20312 rows, 53344 columns, 391486 nonzeros
+Variable types: 0 continuous, 53344 integer (53344 binary)
+Deterministic concurrent LP optimizer: primal and dual simplex
+Showing primal log only...
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+    8904    1.5559038e+05   0.000000e+00   2.221175e+06      5s
+   14006    1.4690716e+05   0.000000e+00   0.000000e+00      7s
+Concurrent spin time: 0.62s (can be avoided by choosing Method=3)
+
+Solved with primal simplex
+   14006    1.4690716e+05   0.000000e+00   0.000000e+00      7s
+
+Use crossover to convert LP symmetric solution to basic solution...
+
+Root crossover log...
+
+    5431 DPushes remaining with DInf 0.0000000e+00                 7s
+       0 DPushes remaining with DInf 0.0000000e+00                 8s
+
+    4852 PPushes remaining with PInf 0.0000000e+00                 8s
+       0 PPushes remaining with PInf 0.0000000e+00                 9s
+
+  Push phase complete: Pinf 0.0000000e+00, Dinf 1.8080344e-09      9s
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+   22855    1.4690716e+05   0.000000e+00   0.000000e+00      9s
+Crossover time: 1.74 seconds (0.65 work units)
+   22855    1.4690716e+05   0.000000e+00   0.000000e+00      9s
+
+Root relaxation: objective 1.469072e+05, 22855 iterations, 5.19 seconds (2.44 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 146907.160    0 5943          - 146907.160      -     -   47s
+     0     0 146907.160    0 5787          - 146907.160      -     -   61s
+     0     0 146907.160    0 5773          - 146907.160      -     -   71s
+     0     0 146907.160    0 5739          - 146907.160      -     -   98s
+     0     0 146907.160    0 5653          - 146907.160      -     -  112s
+     0     0 146907.160    0 5580          - 146907.160      -     -  126s
+     0     0 146907.160    0 5630          - 146907.160      -     -  140s
+     0     0 146907.160    0 5639          - 146907.160      -     -  156s
+     0     0 146907.160    0 5663          - 146907.160      -     -  176s
+     0     0 146907.160    0 5550          - 146907.160      -     -  191s
+     0     0 146907.160    0 5615          - 146907.160      -     -  205s
+H    0     0                    202830.00000 146907.160  27.6%     -  272s
+     0     0          -    0      202830.000 146907.160  27.6%     - 3600s
+
+Cutting planes:
+  Clique: 586
+  MIR: 113
+  Knapsack: 17
+  StrongCG: 1
+  GUB cover: 3
+  Zero half: 122
+
+Explored 1 nodes (1243304 simplex iterations) in 3600.05 seconds (1781.26 work units)
+Thread count was 12 (of 12 available processors)
+
+Solution count 1: 202830 
+
+Time limit reached
+Best objective 2.028300000000e+05, best bound 1.469100000000e+05, gap 27.5699%

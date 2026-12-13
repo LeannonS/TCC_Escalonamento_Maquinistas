@@ -1,0 +1,50 @@
+
+Gurobi 12.0.1 (linux64) logging started Sun Nov 16 14:37:12 2025
+
+Set parameter Username
+Set parameter LicenseID to value 2661441
+Academic license - for non-commercial use only - expires 2026-05-06
+Set parameter LogToConsole to value 0
+Set parameter TimeLimit to value 3600
+Gurobi Optimizer version 12.0.1 build v12.0.1rc0 (linux64 - "Ubuntu 24.04.2 LTS")
+
+CPU model: 12th Gen Intel(R) Core(TM) i7-12700H, instruction set [SSE2|AVX|AVX2]
+Thread count: 20 physical cores, 20 logical processors, using up to 20 threads
+
+Non-default parameters:
+TimeLimit  3600
+LogToConsole  0
+
+Optimize a model with 11492 rows, 51020 columns and 383120 nonzeros
+Model fingerprint: 0xb14120a0
+Variable types: 0 continuous, 51020 integer (51020 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 5e+00]
+  Objective range  [1e+00, 1e+01]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 1e+00]
+Presolve removed 7641 rows and 39897 columns
+Presolve time: 0.45s
+Presolved: 3851 rows, 11123 columns, 68428 nonzeros
+Variable types: 0 continuous, 11123 integer (11123 binary)
+
+Root relaxation: objective -1.251290e+02, 14225 iterations, 1.15 seconds (1.65 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 -125.12903    0  290          - -125.12903      -     -    2s
+H    0     0                    -122.0000000 -125.12903  2.56%     -    2s
+H    0     0                    -123.0000000 -125.12903  1.73%     -    2s
+     0     0 -124.55556    0  257 -123.00000 -124.55556  1.26%     -    2s
+     0     0 -124.55556    0  120 -123.00000 -124.55556  1.26%     -    4s
+H    0     0                    -124.0000000 -124.55556  0.45%     -    4s
+
+Explored 1 nodes (38647 simplex iterations) in 4.28 seconds (6.28 work units)
+Thread count was 20 (of 20 available processors)
+
+Solution count 3: -124 -123 -122 
+No other solutions better than -124
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective -1.240000000000e+02, best bound -1.240000000000e+02, gap 0.0000%
