@@ -1,0 +1,112 @@
+Instance set B — driver-count minimization + vacation satisfaction
+====================================================================
+
+This instance set is used by the rscp_VACATION_GRB solver, which both
+minimizes the number of machinists (train drivers) used in the roster
+AND maximizes their satisfaction regarding requested vacation days. It
+is the only instance set that carries vacation-request data.
+
+File types
+----------
+
+  File type      Line format      Index range              Possible values
+  vac_<d>_<n>    i j value        i = 0..19, j = 0..d-1     -10, -1, 10
+  start_<k>.dat  i value          i = 0..19                 0..11
+
+start_<k>.dat — initial-task vector
+------------------------------------
+
+- k: file number, 0 to 9 (10 files: start_0.dat .. start_9.dat).
+- Format per line: "i value"
+    - i: machinist index (0 to 19; 20 machinists)
+    - value: integer task code between 0 and 10, representing the task
+      each machinist was performing on the last day of the previous
+      planning period.
+- Each file has 20 lines.
+- Value distribution across a file:
+    - 0 to 7 → each appears exactly once.
+    - 8, 9   → each appears exactly twice.
+    - 10     → appears for the remaining lines.
+- The order of the lines is shuffled to introduce variety between files.
+
+vac_<d>_<n> — vacation-request matrix
+---------------------------------------
+
+- d: planning-horizon length in days (15, 30, 45, 60, 90, 180 or 360).
+- n: instance number (0 to 19).
+- Format per line: "i j value"
+    - i: machinist index (0 to 19)
+    - j: day index within the horizon (0 to d-1)
+    - value:
+        -10 → machinist i requested vacation on day j;
+        -1  → machinist i requested a single day off on day j (NOTE:
+              the current Gurobi model, modelGRB_vac in modelFerias.c,
+              remaps -1 to 10 before optimizing, i.e. it does not treat
+              a simple day-off request as a vacation request);
+        10  → ordinary day (no vacation requested for machinist i on
+              day j).
+- Each file contains 20 x d lines (20 machinists, d days); every pair
+  (i, j) appears exactly once.
+
+  Generation rules depend on d and n:
+
+  - d = 15:
+      - if n < 15: one randomly chosen machinist has a scheduled
+        vacation (value -10) spanning one continuous 10-day period.
+      - if n >= 15: two randomly chosen machinists each have a
+        scheduled vacation (value -10) spanning one continuous 10-day
+        period.
+      - for every n: two machinists without scheduled vacation each
+        receive one random day marked as a single day off (value -1).
+
+  - d = 30:
+      - if n < 15: one randomly chosen machinist has a scheduled
+        vacation, with the -10 values arranged in either one continuous
+        30-day period or one continuous 15-day period (chosen at
+        random).
+      - if n >= 15: two randomly chosen machinists have a scheduled
+        vacation (value -10), each scheduled as either one continuous
+        15-day period per machinist, or one continuous 10-day period.
+      - for every n: two machinists without scheduled vacation each
+        receive one random day marked as a single day off (value -1).
+
+  - d = 45:
+      - if n < 15: one randomly chosen machinist has the -10 values
+        arranged in one of: one continuous 30-day period, one
+        continuous 15-day period, or one continuous 10-day period
+        (chosen at random).
+      - if n >= 15: two randomly chosen machinists have a scheduled
+        vacation, with the -10 values arranged as above (one continuous
+        30-, 15- or 10-day period).
+      - for every n: three machinists without scheduled vacation each
+        receive one random day marked as a single day off (value -1).
+
+  - d = 60: same generation rule as d = 45.
+
+  - d = 90: same generation rule as d = 45, except that four machinists
+    (instead of three) without scheduled vacation each receive one
+    random day marked as a single day off.
+
+  - d = 180:
+      - if n < 15: six randomly chosen machinists have the -10 values
+        arranged in one of: one continuous 30-day period, two
+        continuous 15-day periods, or three continuous 10-day periods
+        (chosen at random).
+      - if n >= 15: nine randomly chosen machinists have a scheduled
+        vacation, arranged the same way (one continuous 30-day period,
+        two continuous 15-day periods, or three continuous 10-day
+        periods).
+      - for every n: four machinists without scheduled vacation each
+        receive one random day marked as a single day off (value -1).
+
+  - d = 360:
+      - if n < 15: twelve randomly chosen machinists have the -10
+        values arranged in one of: one continuous 30-day period, two
+        different continuous 15-day periods, or three different
+        continuous 10-day periods.
+      - if n >= 15: ALL machinists have a scheduled vacation, arranged
+        the same way (one continuous 30-day period, two different
+        continuous 15-day periods, or three different continuous
+        10-day periods).
+      - for every n: six machinists each receive one random day marked
+        as a single day off (value -1), outside their vacation period.
